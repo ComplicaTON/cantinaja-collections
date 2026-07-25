@@ -1,0 +1,6 @@
+name: LOCAL
+variables:
+  - name: uri-cardapio
+    value: http://localhost:8081
+  - name: uri-carteira
+    value: http://localhost:8082

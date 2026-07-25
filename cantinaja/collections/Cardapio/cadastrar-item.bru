@@ -1,0 +1,27 @@
+meta {
+  name: cadastrar-item
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{uri-cardapio}}/api/:version/itens
+  body: json
+  auth: inherit
+}
+
+params:path {
+  version: v1
+}
+
+body:json {
+  {
+    "nome": "Coxinha",
+    "preco": 7.50
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,27 @@
+meta {
+  name: recarregar-carteira
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{uri-carteira}}/api/:version/carteiras/:alunoId/recargas
+  body: json
+  auth: inherit
+}
+
+params:path {
+  alunoId: 2
+  version: v1
+}
+
+body:json {
+  {
+    "valor": 20
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

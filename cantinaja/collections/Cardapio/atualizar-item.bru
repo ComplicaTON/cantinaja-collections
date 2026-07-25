@@ -1,0 +1,27 @@
+meta {
+  name: atualizar-item
+  type: http
+  seq: 3
+}
+
+patch {
+  url: {{uri-cardapio}}/api/:version/itens/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  version: v1
+  id: 1
+}
+
+body:json {
+  {
+    "nome": "Coxinha de carne do sol"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,16 @@
+opencollection: 1.0.0
+info:
+  name: "cantinaja"
+  type: workspace
+
+collections:
+  - name: "Cardapio"
+    path: "collections\\Cardapio"
+  - name: "Carteira"
+    path: "collections\\Carteira"
+
+specs:
+
+docs: ''
+
+activeEnvironmentUid: ju3fyw000000000000000
